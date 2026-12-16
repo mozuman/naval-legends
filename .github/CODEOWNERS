@@ -1,0 +1,16 @@
+# Sensitive paths need review from @toontube (MOZUMA owner).
+# Later rules win, so the broad catch-alls are not used here on purpose.
+/.github/                 @toontube
+.env*                     @toontube
+next.config.*             @toontube
+**/prisma/migrations/     @toontube
+**/supabase/migrations/   @toontube
+**/stripe/                @toontube
+**/stripe_listener/       @toontube
+**/*stripe*               @toontube
+**/payment*/              @toontube
+**/*payment*              @toontube
+**/checkout/              @toontube
+**/auth/                  @toontube
+**/*auth*                 @toontube
+**/middleware.*           @toontube
