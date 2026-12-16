@@ -1,0 +1,26 @@
+name: ci
+
+# Minimal quality gate: install, lint, typecheck, build.
+on:
+  pull_request:
+  push:
+    branches: ["master"]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install
+        run: npm ci
+      # No lint script in package.json: lint step skipped.
+      # TypeScript is not a dependency (astro build does its own checks): typecheck skipped.
+      - name: Build
+        run: npm run build
