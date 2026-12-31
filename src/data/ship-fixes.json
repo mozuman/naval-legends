@@ -1,0 +1,473 @@
+{
+ "_note": "Applied by scripts/ships/apply-fixes.py. add: battleships the class-only import missed. remove: US battleships that were never commissioned, so nobody served on them.",
+ "add": [
+  {
+   "id": "Q696891",
+   "name": "Mikasa",
+   "hull_number": null,
+   "navy": "Imperial Japanese Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1902-01-01",
+   "decommissioned": "1923-01-01",
+   "conflicts": [
+    "Siberian Intervention",
+    "Russo-Japanese War"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yokosuka-mikasa-08-2010.png",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Japanese_battleship_Mikasa"
+  },
+  {
+   "id": "Q196811",
+   "name": "Tsesarevich",
+   "hull_number": null,
+   "navy": "Imperial Russian Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsesarevich1903France.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_battleship_Tsesarevich"
+  },
+  {
+   "id": "Q1165087",
+   "name": "French battleship Suffren",
+   "hull_number": null,
+   "navy": "French Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1904-01-01",
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/French%20battleship%20Suffren.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/French_battleship_Suffren"
+  },
+  {
+   "id": "Q1193053",
+   "name": "HMS Agincourt",
+   "hull_number": null,
+   "navy": "Royal Navy",
+   "class": null,
+   "ship_type": "dreadnought",
+   "commissioned": "1913-01-01",
+   "decommissioned": null,
+   "conflicts": [
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS%20Agincourt%201915.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Agincourt_(1913)"
+  },
+  {
+   "id": "Q308909",
+   "name": "HMS Dreadnought",
+   "hull_number": null,
+   "navy": "Royal Navy",
+   "class": null,
+   "ship_type": "dreadnought",
+   "commissioned": "1906-12-02",
+   "decommissioned": null,
+   "conflicts": [
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS%20Dreadnought%201906%20H61017.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+  },
+  {
+   "id": "Q1259156",
+   "name": "HSwMS Dristigheten",
+   "hull_number": null,
+   "navy": "Swedish Navy",
+   "class": null,
+   "ship_type": "coastal defense ship",
+   "commissioned": "1901-09-05",
+   "decommissioned": "1947-06-13",
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS%20Dristigheten.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HSwMS_Dristigheten"
+  },
+  {
+   "id": "Q1581857",
+   "name": "Sissoi Veliky",
+   "hull_number": null,
+   "navy": "Imperial Russian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": "1896-01-01",
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naval%20ships%20of%20Russia%20by%20Apostoli%20-%20035.%20Squadron%20battleship%20%22Sisoy%20Velikiy%22.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_battleship_Sissoi_Veliky"
+  },
+  {
+   "id": "Q1360660",
+   "name": "HMS Vanguard",
+   "hull_number": "23",
+   "navy": "Royal Navy",
+   "class": null,
+   "ship_type": "fast battleship",
+   "commissioned": "1944-11-30",
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/British%20battleship%20HMS%20Vanguard%20%2823%29%20underway%20c1947.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Vanguard_(23)"
+  },
+  {
+   "id": "Q427345",
+   "name": "Dingyuan",
+   "hull_number": null,
+   "navy": "Qing dynasty",
+   "class": "Dingyuan-class ironclad",
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [
+    "First Sino-Japanese War"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/ChineseTing-yuen.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Chinese_ironclad_Dingyuan"
+  },
+  {
+   "id": "Q2301913",
+   "name": "HMS Neptune",
+   "hull_number": null,
+   "navy": "Royal Navy",
+   "class": null,
+   "ship_type": "dreadnought",
+   "commissioned": "1909-01-01",
+   "decommissioned": null,
+   "conflicts": [
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS%20Neptune%20%28Royal%20Navy%20battleship%29.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Neptune_(1909)"
+  },
+  {
+   "id": "Q2344799",
+   "name": "USS Iowa",
+   "hull_number": "BB-4",
+   "navy": "United States Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1897-06-16",
+   "decommissioned": "1923-03-27",
+   "conflicts": [
+    "Spanish–American War",
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iowa%20%28BB4%29.%20Port%20bow%2C%20entering%20drydock%2C%2009-01-1898%20-%20NARA%20-%20535433.tif",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/USS_Iowa_(BB-4)"
+  },
+  {
+   "id": "Q635890",
+   "name": "Dvenadsat Apostolov",
+   "hull_number": null,
+   "navy": "Imperial Russian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": "1892-10-01",
+   "decommissioned": null,
+   "conflicts": [
+    "Silent fight"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dvenadtsat%27Apostolov1900sSevastopol.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_battleship_Dvenadsat_Apostolov"
+  },
+  {
+   "id": "Q2455681",
+   "name": "Dante Alighieri",
+   "hull_number": null,
+   "navy": "Royal Italian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Italian%20battleship%20Dante%20Alighieri.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Italian_battleship_Dante_Alighieri"
+  },
+  {
+   "id": "Q2065996",
+   "name": "Rostislav",
+   "hull_number": null,
+   "navy": "Russian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostislav%20battleship.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_battleship_Rostislav"
+  },
+  {
+   "id": "Q671602",
+   "name": "USS Maine",
+   "hull_number": "ACR-1",
+   "navy": "United States Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1895-12-16",
+   "decommissioned": "1898-02-15",
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS%20Maine%20entering%20Havana%20harbor%20HD-SN-99-01929.JPEG",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/USS_Maine_(1890)"
+  },
+  {
+   "id": "Q2448309",
+   "name": "Affondatore",
+   "hull_number": null,
+   "navy": "Royal Italian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": "1865-06-06",
+   "decommissioned": "1907-10-11",
+   "conflicts": [
+    "Third Italian War of Independence"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Affondatore.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Italian_ironclad_Affondatore"
+  },
+  {
+   "id": "Q1118348",
+   "name": "French battleship Henri IV",
+   "hull_number": null,
+   "navy": "French Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20IV%20in%20Dardanelles-Agence%20Rol.jpeg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/French_battleship_Henri_IV"
+  },
+  {
+   "id": "Q1123441",
+   "name": "Potemkin",
+   "hull_number": null,
+   "navy": "Imperial Russian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [
+    "Potemkin Mutiny",
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Knyaz%27Potemkin-Tavricheskiy1905-Q81552.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin"
+  },
+  {
+   "id": "Q3010522",
+   "name": "French battleship Iéna",
+   "hull_number": null,
+   "navy": "French Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1902-01-01",
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/I%C3%A9na.JPG",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/French_battleship_I%C3%A9na"
+  },
+  {
+   "id": "Q3018142",
+   "name": "Jauréguiberry",
+   "hull_number": null,
+   "navy": "French Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaureguiberry%20Marius%20Bar.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/French_battleship_Jaur%C3%A9guiberry"
+  },
+  {
+   "id": "Q3241668",
+   "name": "USS Texas",
+   "hull_number": null,
+   "navy": "United States Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1895-08-15",
+   "decommissioned": "1911-10-10",
+   "conflicts": [
+    "Spanish–American War"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/USS%20Texas2.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/USS_Texas_(1892)"
+  },
+  {
+   "id": "Q2568257",
+   "name": "Pelayo",
+   "hull_number": null,
+   "navy": "Spanish Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [
+    "Spanish–American War"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelayo%20at%20Genoa%2C%20October%201892.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Spanish_battleship_Pelayo"
+  },
+  {
+   "id": "Q2939808",
+   "name": "Carnot",
+   "hull_number": null,
+   "navy": "French Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Battleship%20Carnot-Marius%20Bar.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/French_battleship_Carnot"
+  },
+  {
+   "id": "Q2708050",
+   "name": "NRP Vasco da Gama",
+   "hull_number": null,
+   "navy": "Portuguese Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": "1876-06-20",
+   "decommissioned": "1933-01-01",
+   "conflicts": [
+    "Madeira uprising",
+    "World War I"
+   ],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/2006-11-Lisbonne%20040.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Portuguese_ironclad_Vasco_da_Gama"
+  },
+  {
+   "id": "Q4388130",
+   "name": "HMS Renown",
+   "hull_number": null,
+   "navy": "Royal Navy",
+   "class": null,
+   "ship_type": "pre-dreadnought battleship",
+   "commissioned": "1897-01-01",
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/HMS%20Renown%20%281895%29%20starboard%20quarter.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/HMS_Renown_(1895)"
+  },
+  {
+   "id": "Q43080092",
+   "name": "Deodoro",
+   "hull_number": null,
+   "navy": "Brazilian Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brazilian%20coastal%20defense%20ship%20Marshal%20Deodoro%20NH%20101480.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Brazilian_coastal_defense_ship_Deodoro"
+  },
+  {
+   "id": "Q11285566",
+   "name": "Ottoman ironclad Âsâr-ı Tevfik",
+   "hull_number": null,
+   "navy": "Ottoman Navy",
+   "class": null,
+   "ship_type": "battleship",
+   "commissioned": null,
+   "decommissioned": null,
+   "conflicts": [],
+   "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asar-i%20Tewfik%20big.jpg",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ottoman_ironclad_Asar-i_Tevfik"
+  }
+ ],
+ "hull": {
+  "Q2697088": "BB-1",
+  "Q2697074": "BB-2",
+  "Q3235607": "BB-3",
+  "Q3273486": "BB-5",
+  "Q3274040": "BB-6",
+  "Q3273220": "BB-22",
+  "Q369987": "CV-6"
+ },
+ "remove": [
+  "Q1187870",
+  "Q15631797",
+  "Q9364128",
+  "Q776800",
+  "Q4176813",
+  "Q4176526",
+  "Q9364145",
+  "Q1761672",
+  "Q9364151",
+  "Q4176803",
+  "Q7453064",
+  "Q4176782",
+  "Q9364207",
+  "Q546494"
+ ],
+ "stories": {
+  "Q685632": [],
+  "Q7875498": [],
+  "Q662230": [],
+  "Q158427": [
+   "deutschland-renamed"
+  ],
+  "Q32856": [],
+  "Q2470471": [],
+  "Q1483636": [
+   "uss-new-orleans-pearl-harbor",
+   "uss-new-orleans-coconut-bow"
+  ],
+  "Q7873145": [],
+  "Q712703": [
+   "uss-pueblo-captured"
+  ],
+  "Q506022": [
+   "uss-arizona-pearl-harbor"
+  ],
+  "Q220239": [
+   "hms-hood-three-survivors"
+  ],
+  "Q369987": [
+   "uss-enterprise-cv6"
+  ],
+  "Q1318636": [
+   "hms-warspite-grand-old-lady"
+  ],
+  "Q1328905": [
+   "uss-nevada-pearl-harbor"
+  ],
+  "Q308909": [
+   "hms-dreadnought-hoax"
+  ],
+  "Q696891": [
+   "battle-of-tsushima"
+  ],
+  "Q150857": [
+   "bismarck-last-battle"
+  ],
+  "Q153370": [
+   "tirpitz-lone-queen"
+  ],
+  "Q215010": [
+   "yamato-last-sortie"
+  ],
+  "Q154115": [
+   "graf-spee-river-plate"
+  ],
+  "Q944436": [
+   "uss-constitution-old-ironsides"
+  ],
+  "Q217463": [
+   "kursk-submarine-disaster"
+  ],
+  "Q2992278": [
+   "moskva-sinking-2022"
+  ]
+ }
+}
